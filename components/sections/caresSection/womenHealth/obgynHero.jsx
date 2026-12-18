@@ -54,9 +54,11 @@ export default function ObgynHero() {
           </h1>
 
           <p className={styles.description}>
-            Comprehensive care for every stage of life, from annual wellness screenings
+            Comprehensive OBGYN care for every stage of life delivered with empathy and expertise. 
             <br className={styles.desktopBreak} />
-            to specialized obstetrics, delivered with empathy and expert support.
+            Our team provides holistic pregnancy, cancer screening, and specialized
+            <br className={styles.desktopBreak} />
+            gynecologic surgical care for you and your family’s OBGYN needs.
           </p>
         </div>
       </motion.div>

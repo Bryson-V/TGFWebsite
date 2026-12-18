@@ -18,7 +18,6 @@ const FILTER_MAP = {
 };
 
 function ProfileModal({ director, onClose }) {
-  // Close modal on Escape key press
   useEffect(() => {
     const handleKeyDown = (event) => {
       if (event.key === "Escape") onClose();
@@ -132,7 +131,7 @@ function ProfileModal({ director, onClose }) {
 
 function BoardOfDoctorsContent({ defaultCategory = "all" }) {
   const router = useRouter();
-  const pathname = usePathname(); // Dynamic route preservation (fixes 404)
+  const pathname = usePathname();
   const searchParams = useSearchParams();
   const [selectedMember, setSelectedMember] = useState(null);
 

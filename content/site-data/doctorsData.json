@@ -231,6 +231,34 @@
         "Dr. Patrick Santos provides whole-person family medicine, emphasizing preventive health routines, acute condition management, and chronic disease care.",
         "He is dedicated to delivering accessible, high-quality primary care to ensure patients and families maintain optimal health throughout all stages of life."
       ]
+    },
+    {
+      "id": "11",
+      "category": "obgyn",
+      "name": "Dr. Jacqueline M.K. Wong, MD, MSCR, FACOG",
+      "specialty": "Obstetrics & Gynecology",
+      "email": "",
+      "image": "/images/PatientResources/doctors/",
+      "education": [
+        "Residency: Obstetrics and Gynecology, Northwestern McGaw Medical Center and John H. Stroger Jr. Hospital of Cook County (Chicago)",
+        "Fellowship: Minimally Invasive Gynecologic Surgery, University of North Carolina at Chapel Hill"
+      ],
+      "certifications": [
+        "Board-Certified in Obstetrics and Gynecology",
+        "Focused Practice Designation in Minimally Invasive Gynecologic Surgery",
+        "Fellow of the American Congress of Obstetricians and Gynecologists (FACOG)"
+      ],
+      "preview": [
+        "Obstetric and gynecologic care",
+        "Minimally invasive gynecologic surgery",
+        "Endometriosis & chronic pelvic pain",
+        "Preventive care & collaborative gynecologic cancer care",
+        "Accepting new patients and referrals"
+      ],
+      "bio": [
+        "Dr. Jacqueline M.K. Wong is a board-certified OB/GYN and fellowship-trained minimally invasive gynecologic surgeon who joined the Todu Guam Foundation Health and Wellness Center women's health team in late summer 2026.",
+        "Before relocating permanently to Guam, she spent nearly a decade in academic medicine (including at Oregon Health & Science University), and she welcomes new patients and referrals for obstetric care, endometriosis, chronic pelvic pain, preventive care, and collaborative gynecologic cancer care."
+      ]
     }
   ]
 }

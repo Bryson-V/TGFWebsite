@@ -12,8 +12,8 @@ export default function ObgynTeamSection() {
           <span className={styles.subTag}>EXPERT CLINICAL CARE</span>
           <h2 className={styles.title}>Meet Our OB/GYN Specialists</h2>
           <p className={styles.description}>
-            Our board-certified gynecologists, obstetricians, and midwives are dedicated
-            to offering supportive and compassionate clinical care.
+            Meet our obstetrics and gynecology specialists, dedicated to providing supportive,
+            personalized, and compassionate women's healthcare.
           </p>
           <div className={styles.actionWrapper}>
             <Link href="../patient/doctors?category=obgyn" className={styles.ctaButton}>

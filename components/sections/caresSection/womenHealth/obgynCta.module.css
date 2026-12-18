@@ -1,6 +1,5 @@
-/* endoCtaBanner.module.css */
 .section {
-  padding: 2rem 5% 4rem 5%;
+  padding: 2rem 5% 2rem 5%;
   background-color: #f8fafc;
   display: flex;
   justify-content: center;
@@ -10,7 +9,7 @@
   background: #fff5f5;
   border: 1px solid #fed7d7;
   border-radius: 24px;
-  padding: 2.5rem 3rem;
+  padding: 2.5rem 3rem 1rem 3rem;
   max-width: 960px;
   width: 100%;
 }
@@ -74,16 +73,40 @@
   margin-bottom: 0.25rem;
 }
 
+a.contactNumber:hover {
+  text-decoration: underline;
+}
+
 .contactSub {
   font-size: 0.85rem;
   color: #742a2a;
 }
 
+.clinicFooter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  margin-top: 1rem;
+  margin-bottom: 0;
+  padding-top: 0.75rem;
+  padding-bottom: 0;
+  border-top: 1px solid #fed7d7;
+  color: #4a1515;
+  font-size: 1.05rem;
+  text-align: center;
+}
+
+.clinicAddress {
+  margin: 0;
+  padding: 0;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
 @media (max-width: 768px) {
   .noticeCard {
-    padding: 1.5rem;
-  }
-  .contactBoxes {
-    grid-template-columns: 1fr;
+    padding: 1rem 1rem 0.75rem 1rem;
   }
 }

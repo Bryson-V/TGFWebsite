@@ -27,8 +27,25 @@
     "id": "cancer",
     "iconType": "FaPrescriptionBottleAlt",
     "title": "Cervical Cancer Screening & Abnormal Pap smears",
+    "subtitle": "Cancer prevention and surveillance",
     "summary": "",
     "image": "/images/Services/endo/services-thyroid.jpg",
     "details": ""
+  },
+  {
+    "id": "minimally-invasive-surgery",
+    "icon": "FaStethoscope",
+    "title": "Minimally Invasive Gynecology Surgery",
+    "subtitle": "Complex surgical management",
+    "description": "Skilled and expert gynecologic surgical care, including minimally-invasive laparoscopic and hysteroscopic management of polyps, fibroids, endometriosis, ovarian cysts, and more.",
+    "image": "/images/CaresAndServices/Obgyn/Hero.jpeg"
+  },
+  {
+    "id": "chronic-pelvic-pain",
+    "icon": "FaHeartbeat",
+    "title": "Chronic Pelvic Pain",
+    "subtitle": "Holistic pain diagnosis and management",
+    "description": "Comprehensive diagnosis and holistic treatment planning for chronic pelvic pain to help you regain control and function in your life.",
+    "image": "/images/CaresAndServices/Obgyn/Hero.jpeg"
   }
 ]
