@@ -6,6 +6,7 @@ import GetInvolved from "@/components/sections/homepage/GetInvolved";
 import NewsGrid from "@/components/sections/about/news/NewsGrid";
 import PressGrid from "@/components/sections/about/press/PressGrid";
 import SocialMedia from "@/components/sections/homepage/SocialMedia";
+import HealowPromo from "@/components/sections/homepage/HealowPromo";
 /**
  * Homepage
  *
@@ -17,6 +18,7 @@ import SocialMedia from "@/components/sections/homepage/SocialMedia";
 export default function HomePage() {
   return (
     <>
+      <HealowPromo />
       <Hero />
       <WhyWereHere />
       <ProgramsWheel />

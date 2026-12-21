@@ -44,25 +44,7 @@
       ]
     },
     {
-      "id": "3",
-      "category": "primaryCare",
-      "name": "Elena Taneva-Cholakova, FNP",
-      "specialty": "Family Medicine",
-      "email": "etaneva@toduguam.com",
-      "image": "/images/PatientResources/doctors/elena-taneva.png",
-      "education": [],
-      "certifications": [],
-      "preview": [
-        "Brings dedicated family nursing expertise and personalized patient attention.",
-        "Focuses on holistic wellness, lifestyle medicine, and routine screenings."
-      ],
-      "bio": [
-        "Elena Taneva-Cholakova brings dedicated family nursing expertise with a core focus on holistic wellness, preventative health screenings, and community care.",
-        "She works closely with patients to emphasize lifestyle medicine, empowering them to take charge of their everyday physical and mental health."
-      ]
-    },
-    {
-      "id": "4",
+      "id": "5",
       "category": "primaryCare",
       "name": "Dr. Edwin Supit, MD",
       "specialty": "Internal Medicine",
@@ -80,7 +62,7 @@
       ]
     },
     {
-      "id": "5",
+      "id": "6",
       "category": "obgyn",
       "name": "Dr. Sam Song, MD, FACOG",
       "specialty": "Obstetrics & Gynecology",
@@ -106,7 +88,7 @@
       ]
     },
     {
-      "id": "6",
+      "id": "7",
       "category": "obgyn",
       "name": "Dr. William Vercio, MD",
       "specialty": "Obstetrics & Gynecology",
@@ -124,7 +106,7 @@
       ]
     },
     {
-      "id": "7",
+      "id": "8",
       "category": "mindCare",
       "name": "Dr. Danny McClure, DO",
       "specialty": "Psychiatry, Medical Director",
@@ -151,7 +133,7 @@
       ]
     },
     {
-      "id": "8",
+      "id": "9",
       "category": "mindCare",
       "name": "Dr. Alan Butler, PsyD",
       "specialty": "Clinical Psychologist",
@@ -182,7 +164,7 @@
       ]
     },
     {
-      "id": "9",
+      "id": "10",
       "category": "endocrinology",
       "name": "Dr. Fredrick Niegos, MD, FACE, CDD",
       "specialty": "Endocrinology and Internal Medicine",
@@ -210,7 +192,7 @@
       ]
     },
     {
-      "id": "10",
+      "id": "11",
       "category": "primaryCare",
       "name": "Dr. Patrick Santos, MD",
       "specialty": "Family Medicine",
@@ -233,15 +215,16 @@
       ]
     },
     {
-      "id": "11",
+      "id": "12",
       "category": "obgyn",
       "name": "Dr. Jacqueline M.K. Wong, MD, MSCR, FACOG",
       "specialty": "Obstetrics & Gynecology",
       "email": "",
       "image": "/images/PatientResources/doctors/",
       "education": [
-        "Residency: Obstetrics and Gynecology, Northwestern McGaw Medical Center and John H. Stroger Jr. Hospital of Cook County (Chicago)",
-        "Fellowship: Minimally Invasive Gynecologic Surgery, University of North Carolina at Chapel Hill"
+        "Obstetrics and Gynecology, Northwestern McGaw Medical Center and John H. Stroger Jr. Hospital of Cook County (Chicago)",
+        "Minimally Invasive Gynecologic Surgery, University of North Carolina at Chapel Hill",
+        "Spent nearly a decade in academic medicine (including time at Oregon Health & Science University) before relocating permanently to Guam."
       ],
       "certifications": [
         "Board-Certified in Obstetrics and Gynecology",
@@ -256,8 +239,7 @@
         "Accepting new patients and referrals"
       ],
       "bio": [
-        "Dr. Jacqueline M.K. Wong is a board-certified OB/GYN and fellowship-trained minimally invasive gynecologic surgeon who joined the Todu Guam Foundation Health and Wellness Center women's health team in late summer 2026.",
-        "Before relocating permanently to Guam, she spent nearly a decade in academic medicine (including at Oregon Health & Science University), and she welcomes new patients and referrals for obstetric care, endometriosis, chronic pelvic pain, preventive care, and collaborative gynecologic cancer care."
+        "Dr. Jacqueline M.K. Wong is a board-certified OB/GYN and fellowship-trained minimally invasive gynecologic surgeon at Todu Guam Foundation Health and Wellness Center in Tamuning, Guam, accepting new patients and referrals."
       ]
     }
   ]
