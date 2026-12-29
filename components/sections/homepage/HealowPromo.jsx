@@ -4,8 +4,9 @@ import Container from "@/components/ui/Container";
 import styles from "./HealowPromo.module.css";
 
 export default function HealowPromo({
-  portalHref = "/patient-portal/",
-  helpHref = "/contact/",
+  portalHref = "/patient/healow",
+  helpHref = "/about/contacts",
+  practiceCode = "FIDADD",
   headingLevel = "h2",
   phoneImageSrc = "/images/HomePage/healow/HealowPhone.png",
 }) {
@@ -18,15 +19,24 @@ export default function HealowPromo({
         <div className={styles.card}>
           <div className={styles.content}>
             <Heading id={headingId} className={styles.headline}>
-              Book visits and see test results online
+              Healow Patient Portal
             </Heading>
 
             <p className={styles.copy}>
-                We use healow, a free and secure patient portal that keeps your care in one place, so you can check in anytime from your phone or computer.
+              Manage your care anytime with healow, a third-party patient portal
+              and app for booking visits, checking in, viewing test results,
+              video visits, and prescription requests. Patients and approved
+              family members or caregivers can log in from a phone or computer.
             </p>
 
+            {practiceCode ? (
+              <p className={styles.subtitle}>
+                Mobile app clinic code: <strong>{practiceCode}</strong>
+              </p>
+            ) : null}
+
             <div className={styles.actions}>
-              <Button href={portalHref}>Sign in to healow</Button>
+              <Button href={portalHref}>Healow Portal</Button>
               <a className={styles.helpLink} href={helpHref}>
                 Need help signing in?
               </a>

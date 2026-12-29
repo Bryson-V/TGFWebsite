@@ -31,7 +31,11 @@ export default function AppointmentFooter({
               Request an appointment
             </button>
           ) : (
-            <a href={appointmentHref} className={styles.primaryBtn}>
+            <a 
+              href={"https://mycw188.ecwcloud.com/portal24196/jsp/100mp/login_otp.jsp"} className={styles.primaryBtn}
+              target="_blank" 
+              rel="noopener noreferrer" 
+            >
               Request an appointment
             </a>
           )}

@@ -1,11 +1,11 @@
 .promo {
   width: 100%;
-  padding: 2rem 0;
+  padding: clamp(1rem, 3vw, 2rem) 0;
 }
 
 .card {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   background: #ffffff;
   border: 1px solid #cfe4df;
   border-radius: 12px;
@@ -17,14 +17,15 @@
   flex-direction: column;
   justify-content: center;
   align-items: flex-start;
-  padding: clamp(2rem, 5vw, 3.5rem);
-  padding-right: clamp(1.5rem, 3vw, 2.5rem);
+  min-width: 0;
+  padding: clamp(1.5rem, 5vw, 3.5rem);
+  padding-right: clamp(1.25rem, 3vw, 2.5rem);
 }
 
 .headline {
   margin: 0 0 0.75rem;
   max-width: 18ch;
-  font-size: clamp(1.75rem, 3.6vw, 2.5rem);
+  font-size: clamp(1.5rem, 3.6vw, 2.5rem);
   line-height: 1.2;
   font-weight: 700;
   color: #0d4f46;
@@ -32,10 +33,17 @@
 }
 
 .copy {
-  margin: 0 0 1.75rem;
+  margin: 0 0 0.875rem;
   max-width: 46ch;
-  font-size: 1.075rem;
+  font-size: clamp(0.975rem, 1.4vw, 1.075rem);
   line-height: 1.65;
+  color: #17302c;
+}
+
+.subtitle {
+  margin: 0 0 1.5rem;
+  font-size: clamp(0.9rem, 1.2vw, 0.975rem);
+  line-height: 1.4;
   color: #17302c;
 }
 
@@ -43,7 +51,8 @@
   display: flex;
   align-items: center;
   flex-wrap: wrap;
-  gap: 0.75rem 1.5rem;
+  row-gap: 1rem;
+  column-gap: clamp(1.5rem, 3vw, 2.5rem);
 }
 
 .helpLink {
@@ -72,7 +81,8 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  min-height: 360px;
+  min-width: 0;
+  min-height: clamp(240px, 34vw, 360px);
   padding: 1.25rem clamp(1rem, 3vw, 2rem);
 }
 
@@ -90,7 +100,7 @@
   display: block;
   width: auto;
   max-width: min(100%, 420px);
-  max-height: 460px;
+  max-height: clamp(240px, 42vw, 460px);
   height: auto;
   object-fit: contain;
   filter: drop-shadow(0 18px 32px rgba(0, 0, 0, 0.24));
@@ -107,21 +117,35 @@
 }
 
 @media (max-width: 760px) {
+  .promo {
+    padding: 1rem 0;
+  }
+
   .card {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
+    border-radius: 10px;
   }
 
   .content {
-    padding: 2rem 1.5rem 1.5rem;
+    padding: 1.5rem 1.25rem 1.25rem;
   }
 
   .headline {
     max-width: none;
   }
 
+  .subtitle {
+    margin-bottom: 1.25rem;
+  }
+
+  .actions {
+    column-gap: 1.5rem;
+    row-gap: 0.75rem;
+  }
+
   .visual {
-    min-height: 320px;
-    padding: 1.75rem 1.25rem 1.25rem;
+    min-height: 250px;
+    padding: 1.35rem 1rem 1rem;
   }
 
   .visual::before {
@@ -129,7 +153,7 @@
   }
 
   .image {
-    max-width: min(92vw, 340px);
-    max-height: 380px;
+    max-width: min(82vw, 280px);
+    max-height: 300px;
   }
 }
