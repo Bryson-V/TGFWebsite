@@ -1,4 +1,5 @@
 import { useId } from "react";
+import Image from "@/components/ui/Image";
 import Button from "@/components/ui/Button";
 import Container from "@/components/ui/Container";
 import styles from "./HealowPromo.module.css";
@@ -45,10 +46,12 @@ export default function HealowPromo({
 
           <div className={styles.visual} aria-hidden="true">
             {phoneImageSrc ? (
-              <img
-                className={styles.image}
+              <Image
                 src={phoneImageSrc}
                 alt=""
+                fill
+                className={styles.image}
+                sizes="(max-width: 760px) 90vw, 45vw"
               />
             ) : (
               <div className={styles.fallback}>
