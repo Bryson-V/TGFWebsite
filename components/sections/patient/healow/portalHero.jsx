@@ -74,7 +74,7 @@ export default function PortalHero() {
             <a 
               href="https://mycw188.ecwcloud.com/portal24196/jsp/100mp/login_otp.jsp" 
               target="_blank" 
-              rel="noopener noreferrer" 
+              rel="noopener noreferrer"
               className={styles.primaryCta}
             >
               Log In to Patient Portal <FiExternalLink size={18} />
