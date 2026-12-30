@@ -1,4 +1,5 @@
 import { useId } from "react";
+import { FiExternalLink, FiSmartphone } from "react-icons/fi";
 import Image from "@/components/ui/Image";
 import Button from "@/components/ui/Button";
 import Container from "@/components/ui/Container";
@@ -6,7 +7,6 @@ import styles from "./HealowPromo.module.css";
 
 export default function HealowPromo({
   portalHref = "/patient/healow",
-  helpHref = "/about/contacts",
   practiceCode = "FIDADD",
   headingLevel = "h2",
   phoneImageSrc = "/images/HomePage/healow/HealowPhone.png",
@@ -37,10 +37,17 @@ export default function HealowPromo({
             ) : null}
 
             <div className={styles.actions}>
-              <Button href={portalHref}>Healow Portal</Button>
-              <a className={styles.helpLink} href={helpHref}>
-                Need help signing in?
-              </a>
+              <Button href={portalHref}>
+                Healow Portal
+                <FiExternalLink
+                  aria-hidden="true"
+                  style={{
+                    display: "inline-block",
+                    verticalAlign: "-0.125em",
+                    marginLeft: "0.45em",
+                  }}
+                />
+              </Button>
             </div>
           </div>
 
